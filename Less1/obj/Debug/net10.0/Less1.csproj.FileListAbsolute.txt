@@ -1,0 +1,14 @@
+C:\Users\itstep\Desktop\Less1\bin\Debug\net10.0\Less1.exe
+C:\Users\itstep\Desktop\Less1\bin\Debug\net10.0\Less1.deps.json
+C:\Users\itstep\Desktop\Less1\bin\Debug\net10.0\Less1.runtimeconfig.json
+C:\Users\itstep\Desktop\Less1\bin\Debug\net10.0\Less1.dll
+C:\Users\itstep\Desktop\Less1\bin\Debug\net10.0\Less1.pdb
+C:\Users\itstep\Desktop\Less1\obj\Debug\net10.0\Less1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\itstep\Desktop\Less1\obj\Debug\net10.0\Less1.AssemblyInfoInputs.cache
+C:\Users\itstep\Desktop\Less1\obj\Debug\net10.0\Less1.AssemblyInfo.cs
+C:\Users\itstep\Desktop\Less1\obj\Debug\net10.0\Less1.csproj.CoreCompileInputs.cache
+C:\Users\itstep\Desktop\Less1\obj\Debug\net10.0\Less1.dll
+C:\Users\itstep\Desktop\Less1\obj\Debug\net10.0\refint\Less1.dll
+C:\Users\itstep\Desktop\Less1\obj\Debug\net10.0\Less1.pdb
+C:\Users\itstep\Desktop\Less1\obj\Debug\net10.0\Less1.genruntimeconfig.cache
+C:\Users\itstep\Desktop\Less1\obj\Debug\net10.0\ref\Less1.dll
